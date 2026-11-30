@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3934-smallest-unique-subarray](https://github.com/066-dandapat/LeetCode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/066-dandapat/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/066-dandapat/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [1357-apply-discount-every-n-orders](https://github.com/066-dandapat/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
 |  |
 | ------- |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2747-count-zero-request-servers](https://github.com/066-dandapat/LeetCode/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/066-dandapat/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/066-dandapat/LeetCode/tree/master/3934-smallest-unique-subarray) |
+| [1357-apply-discount-every-n-orders](https://github.com/066-dandapat/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -687,6 +689,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/066-dandapat/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/066-dandapat/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
