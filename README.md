@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/066-dandapat/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/066-dandapat/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/066-dandapat/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
+| [1202-smallest-string-with-swaps](https://github.com/066-dandapat/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Hash Table
 |  |
 | ------- |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/066-dandapat/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/066-dandapat/LeetCode/tree/master/3934-smallest-unique-subarray) |
 | [1357-apply-discount-every-n-orders](https://github.com/066-dandapat/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
+| [1202-smallest-string-with-swaps](https://github.com/066-dandapat/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/066-dandapat/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/066-dandapat/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/066-dandapat/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/066-dandapat/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## String
 |  |
 | ------- |
@@ -382,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/066-dandapat/LeetCode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/066-dandapat/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/066-dandapat/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [1202-smallest-string-with-swaps](https://github.com/066-dandapat/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Sliding Window
 |  |
 | ------- |
@@ -426,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/066-dandapat/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/066-dandapat/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [1267-count-servers-that-communicate](https://github.com/066-dandapat/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [1202-smallest-string-with-swaps](https://github.com/066-dandapat/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
 | ------- |
@@ -439,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/066-dandapat/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [1267-count-servers-that-communicate](https://github.com/066-dandapat/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [2076-process-restricted-friend-requests](https://github.com/066-dandapat/LeetCode/tree/master/2076-process-restricted-friend-requests) |
+| [1202-smallest-string-with-swaps](https://github.com/066-dandapat/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -499,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/066-dandapat/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [1267-count-servers-that-communicate](https://github.com/066-dandapat/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/066-dandapat/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
+| [1202-smallest-string-with-swaps](https://github.com/066-dandapat/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Two Pointers
 |  |
 | ------- |
