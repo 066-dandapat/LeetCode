@@ -32,40 +32,23 @@ class Solution(object):
             while queue:
                 node = queue.pop(0)
                 result.append(node)
-
                 for nei in graph[node]:
                     indegree[nei] -= 1
-
                     if indegree[nei] == 0:
                         queue.append(nei)
-
             if len(result) != len(indegree):
                 return []
-
             return result
-
-        # Sort groups
         groupOrder = topoSort(groupGraph, groupIndegree)
-
         if not groupOrder:
             return []
-
-        # Sort items
         itemOrder = topoSort(itemGraph, itemIndegree)
-
         if not itemOrder:
             return []
-
-        # Collect items by group
         groupItems = [[] for _ in range(m)]
-
         for item in itemOrder:
             groupItems[group[item]].append(item)
-
-        # Build final answer
         ans = []
-
         for g in groupOrder:
             ans.extend(groupItems[g])
-
         return ans
