@@ -1,4 +1,3 @@
-
 class Solution(object):
     def sortItems(self, n, m, group, beforeItems):
         """
@@ -8,20 +7,14 @@ class Solution(object):
         :type beforeItems: List[List[int]]
         :rtype: List[int]
         """
-
-        # Assign unique groups to ungrouped items
         for i in range(n):
             if group[i] == -1:
                 group[i] = m
                 m += 1
-
-        # Create graphs and indegree arrays
         groupGraph = [[] for _ in range(m)]
         itemGraph = [[] for _ in range(n)]
-
         groupIndegree = [0] * m
         itemIndegree = [0] * n
-
         for i in range(n):
             for prev in beforeItems[i]:
                 if group[i] == group[prev]:
@@ -30,17 +23,12 @@ class Solution(object):
                 else:
                     groupGraph[group[prev]].append(group[i])
                     groupIndegree[group[i]] += 1
-
-        # Topological sort helper
         def topoSort(graph, indegree):
             queue = []
-
             for i in range(len(indegree)):
                 if indegree[i] == 0:
                     queue.append(i)
-
             result = []
-
             while queue:
                 node = queue.pop(0)
                 result.append(node)
