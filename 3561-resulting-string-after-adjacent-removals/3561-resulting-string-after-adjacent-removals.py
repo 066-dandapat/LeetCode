@@ -1,14 +1,11 @@
-class Solution(object):
-    def resultingString(self, s):
-        """
-        :type s: str
-        :rtype: str
-        """
+class Solution:
+    def resultingString(self, s: str) -> str:
         stack = []
+
         for c in s:
-            if stack and abs(ord(stack[-1]) - ord(c)) in (1, 25):
+            if stack and (abs(ord(stack[-1]) - ord(c)) == 1 or abs(ord(stack[-1]) - ord(c)) == 25):
                 stack.pop()
             else:
                 stack.append(c)
+
         return ''.join(stack)
-__import__("atexit").register(lambda: open("display_runtime.txt", "w").write("000"))
