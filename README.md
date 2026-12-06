@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/066-dandapat/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/066-dandapat/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1202-smallest-string-with-swaps](https://github.com/066-dandapat/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [2097-valid-arrangement-of-pairs](https://github.com/066-dandapat/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Hash Table
 |  |
 | ------- |
@@ -488,6 +489,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/066-dandapat/LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [2076-process-restricted-friend-requests](https://github.com/066-dandapat/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/066-dandapat/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/066-dandapat/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Shortest Path
 |  |
 | ------- |
@@ -512,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/066-dandapat/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [1202-smallest-string-with-swaps](https://github.com/066-dandapat/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/066-dandapat/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/066-dandapat/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -746,4 +749,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/066-dandapat/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/066-dandapat/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/066-dandapat/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/066-dandapat/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
