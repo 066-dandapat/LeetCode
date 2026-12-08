@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/066-dandapat/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1202-smallest-string-with-swaps](https://github.com/066-dandapat/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/066-dandapat/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/066-dandapat/LeetCode/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/066-dandapat/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/066-dandapat/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/066-dandapat/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/066-dandapat/LeetCode/tree/master/2256-minimum-average-difference) |
 ## Enumeration
 |  |
 | ------- |
