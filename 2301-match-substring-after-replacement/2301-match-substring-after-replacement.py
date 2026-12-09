@@ -1,11 +1,5 @@
-class Solution(object):
-    def matchReplacement(self, s, sub, mappings):
-        """
-        :type s: str
-        :type sub: str
-        :type mappings: List[List[str]]
-        :rtype: bool
-        """
+class Solution:
+    def matchReplacement(self, s: str, sub: str, mappings: list[list[str]]) -> bool:
         mp = {}
         for a, b in mappings:
             if a not in mp:
