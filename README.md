@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/066-dandapat/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3360-stone-removal-game](https://github.com/066-dandapat/LeetCode/tree/master/3360-stone-removal-game) |
 | [1201-ugly-number-iii](https://github.com/066-dandapat/LeetCode/tree/master/1201-ugly-number-iii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/066-dandapat/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/066-dandapat/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/066-dandapat/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2295-replace-elements-in-an-array](https://github.com/066-dandapat/LeetCode/tree/master/2295-replace-elements-in-an-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/066-dandapat/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/066-dandapat/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/066-dandapat/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/066-dandapat/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/066-dandapat/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -347,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/066-dandapat/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/066-dandapat/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/066-dandapat/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/066-dandapat/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
 | ------- |
