@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/066-dandapat/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/066-dandapat/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/066-dandapat/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/066-dandapat/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Array
 |  |
 | ------- |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/066-dandapat/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2295-replace-elements-in-an-array](https://github.com/066-dandapat/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/066-dandapat/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/066-dandapat/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Hash Table
 |  |
 | ------- |
@@ -491,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3882-minimum-xor-path-in-a-grid](https://github.com/066-dandapat/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3665-twisted-mirror-path-count](https://github.com/066-dandapat/LeetCode/tree/master/3665-twisted-mirror-path-count) |
 | [1267-count-servers-that-communicate](https://github.com/066-dandapat/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/066-dandapat/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Graph Theory
 |  |
 | ------- |
