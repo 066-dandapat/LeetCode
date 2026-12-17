@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/066-dandapat/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [1992-find-all-groups-of-farmland](https://github.com/066-dandapat/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/066-dandapat/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/066-dandapat/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/066-dandapat/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3886-sum-of-sortable-integers](https://github.com/066-dandapat/LeetCode/tree/master/3886-sum-of-sortable-integers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/066-dandapat/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/066-dandapat/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Greedy
 |  |
 | ------- |
