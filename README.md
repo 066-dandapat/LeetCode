@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/066-dandapat/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/066-dandapat/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/066-dandapat/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/066-dandapat/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 ## Hash Table
 |  |
 | ------- |
@@ -621,11 +622,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/066-dandapat/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/066-dandapat/LeetCode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/066-dandapat/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [2104-sum-of-subarray-ranges](https://github.com/066-dandapat/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/066-dandapat/LeetCode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/066-dandapat/LeetCode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [2104-sum-of-subarray-ranges](https://github.com/066-dandapat/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 ## Counting Sort
 |  |
 | ------- |
