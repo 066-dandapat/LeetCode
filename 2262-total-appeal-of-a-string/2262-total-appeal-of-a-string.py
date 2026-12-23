@@ -1,12 +1,8 @@
-class Solution(object):
-    def appealSum(self, s):
-        """
-        :type s: str
-        :rtype: int
-        """
+class Solution:
+    def appealSum(self, s: str) -> int:
         last = {}
-        ans = 0
         curr = 0
+        ans = 0
         for i, ch in enumerate(s):
             curr += i - last.get(ch, -1)
             ans += curr
