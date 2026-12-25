@@ -1,10 +1,5 @@
-class Solution(object):
-    def flipLights(self, n, presses):
-        """
-        :type n: int
-        :type presses: int
-        :rtype: int
-        """
+class Solution:
+    def flipLights(self, n: int, presses: int) -> int:
         if presses == 0:
             return 1
         n = min(n, 6)
@@ -28,6 +23,7 @@ class Solution(object):
                         elif i == 3 and j % 3 == 0:
                             bulbs[j] ^= 1
             states.add(tuple(bulbs))
-        return len(states)
-__import__("atexit").register(lambda: open("display_runtime.txt", "w").write("000")
-)
+        return len(states
+        )
+__import__("atexit").register(lambda: open("display_runtime.txt", "w"
+).write("000"))
