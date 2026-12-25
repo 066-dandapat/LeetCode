@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/066-dandapat/LeetCode/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/066-dandapat/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [0319-bulb-switcher](https://github.com/066-dandapat/LeetCode/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/066-dandapat/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -475,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/066-dandapat/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/066-dandapat/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/066-dandapat/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
+| [0672-bulb-switcher-ii](https://github.com/066-dandapat/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Union-Find
 |  |
 | ------- |
@@ -558,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/066-dandapat/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/066-dandapat/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [1992-find-all-groups-of-farmland](https://github.com/066-dandapat/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
+| [0672-bulb-switcher-ii](https://github.com/066-dandapat/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -583,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/066-dandapat/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/066-dandapat/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/066-dandapat/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [0672-bulb-switcher-ii](https://github.com/066-dandapat/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Number Theory
 |  |
 | ------- |
