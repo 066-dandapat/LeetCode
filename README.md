@@ -205,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/066-dandapat/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/066-dandapat/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/066-dandapat/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+| [3842-toggle-light-bulbs](https://github.com/066-dandapat/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/066-dandapat/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/066-dandapat/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [2262-total-appeal-of-a-string](https://github.com/066-dandapat/LeetCode/tree/master/2262-total-appeal-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/066-dandapat/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -372,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/066-dandapat/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/066-dandapat/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/066-dandapat/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/066-dandapat/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -611,6 +614,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/066-dandapat/LeetCode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/066-dandapat/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [2295-replace-elements-in-an-array](https://github.com/066-dandapat/LeetCode/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/066-dandapat/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Combinatorics
 |  |
 | ------- |
