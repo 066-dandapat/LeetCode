@@ -1,10 +1,14 @@
-class Solution:
-    def toggleLightBulbs(self, bulbs: list[int]) -> list[int]:
+class Solution(object):
+    def toggleLightBulbs(self, bulbs):
+        """
+        :type bulbs: List[int]
+        :rtype: List[int]
+        """
         on = set()
-        for x in bulbs:
-            if x in on:
-                on.remove(x)
+        for bulb in bulbs:
+            if bulb in on:
+                on.remove(bulb)
             else:
-                on.add(x)
+                on.add(bulb)
         return sorted(on)
 __import__("atexit").register(lambda: open("display_runtime.txt", "w").write("000"))
