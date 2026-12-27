@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/066-dandapat/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [0319-bulb-switcher](https://github.com/066-dandapat/LeetCode/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/066-dandapat/LeetCode/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/066-dandapat/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -432,6 +433,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/066-dandapat/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/066-dandapat/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [2262-total-appeal-of-a-string](https://github.com/066-dandapat/LeetCode/tree/master/2262-total-appeal-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/066-dandapat/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -615,6 +617,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/066-dandapat/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [2295-replace-elements-in-an-array](https://github.com/066-dandapat/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/066-dandapat/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/066-dandapat/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
