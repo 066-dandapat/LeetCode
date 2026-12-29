@@ -1,11 +1,5 @@
-class Solution(object):
-    def maxProfit(self, n, edges, score):
-        """
-        :type n: int
-        :type edges: List[List[int]]
-        :type score: List[int]
-        :rtype: int
-        """
+class Solution:
+    def maxProfit(self, n: int, edges: List[List[int]], score: List[int]) -> int:
         pre = [0] * n
         for u, v in edges:
             pre[v] |= (1 << u)
@@ -15,7 +9,7 @@ class Solution(object):
         for mask in range(size):
             if dp[mask] == -1:
                 continue
-            pos = bin(mask).count('1') + 1
+            pos = mask.bit_count() + 1
             for i in range(n):
                 bit = 1 << i
                 if (mask & bit) == 0:
