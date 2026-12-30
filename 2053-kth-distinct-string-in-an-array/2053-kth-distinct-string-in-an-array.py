@@ -1,10 +1,5 @@
-class Solution(object):
-    def kthDistinct(self, arr, k):
-        """
-        :type arr: List[str]
-        :type k: int
-        :rtype: str
-        """
+class Solution:
+    def kthDistinct(self, arr: list[str], k: int) -> str:
         freq = {}
         for s in arr:
             freq[s] = freq.get(s, 0) + 1
