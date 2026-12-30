@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/066-dandapat/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/066-dandapat/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/066-dandapat/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/066-dandapat/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/066-dandapat/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [2262-total-appeal-of-a-string](https://github.com/066-dandapat/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/066-dandapat/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/066-dandapat/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/066-dandapat/LeetCode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [1267-count-servers-that-communicate](https://github.com/066-dandapat/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/066-dandapat/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/066-dandapat/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -438,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/066-dandapat/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [2262-total-appeal-of-a-string](https://github.com/066-dandapat/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/066-dandapat/LeetCode/tree/master/3894-traffic-signal-color) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/066-dandapat/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |
