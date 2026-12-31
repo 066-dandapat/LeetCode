@@ -548,6 +548,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/066-dandapat/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/066-dandapat/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/066-dandapat/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [1791-find-center-of-star-graph](https://github.com/066-dandapat/LeetCode/tree/master/1791-find-center-of-star-graph) |
 ## Shortest Path
 |  |
 | ------- |
