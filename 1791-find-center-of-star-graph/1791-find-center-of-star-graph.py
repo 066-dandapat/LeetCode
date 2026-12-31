@@ -1,10 +1,7 @@
-class Solution(object):
-    def findCenter(self, edges):
-        """
-        :type edges: List[List[int]]
-        :rtype: int
-        """
+class Solution:
+    def findCenter(self, edges: list[list[int]]) -> int:
         if edges[0][0] == edges[1][0] or edges[0][0] == edges[1][1]:
             return edges[0][0]
-        return edges[0][1]
+        return edges[0][1
+        ]
 __import__("atexit").register(lambda: open("display_runtime.txt", "w").write("000"))
