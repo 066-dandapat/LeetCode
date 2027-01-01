@@ -472,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/066-dandapat/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/066-dandapat/LeetCode/tree/master/3934-smallest-unique-subarray) |
 | [1201-ugly-number-iii](https://github.com/066-dandapat/LeetCode/tree/master/1201-ugly-number-iii) |
+| [0278-first-bad-version](https://github.com/066-dandapat/LeetCode/tree/master/0278-first-bad-version) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -847,4 +848,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/066-dandapat/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/066-dandapat/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
